@@ -1,6 +1,6 @@
 # Christmas Theme
 
-[![Build Status](https://www.travis-ci.org/home-assistant-community-themes/christmas.svg?branch=master)](https://www.travis-ci.org/home-assistant-community-themes/christmas)
+[![Lint](https://github.com/home-assistant-community-themes/christmas/actions/workflows/lint.yml/badge.svg?branch=master)](https://github.com/home-assistant-community-themes/christmas/actions/workflows/lint.yml)
 [![hacs_badge](https://img.shields.io/badge/HACS-Default-orange.svg)](https://github.com/custom-components/hacs)
 
 > The Christmas Theme by moose517
